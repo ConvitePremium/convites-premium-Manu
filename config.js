@@ -49,7 +49,7 @@ window.CONFIG = {
     video: true,
     whatsapp: true,
     localizacao: true,
-    presentes: false,
+    presentes: true,
     dresscode: true,
     manual: true,
     contagem: false
@@ -91,6 +91,7 @@ window.CONFIG = {
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
     dresscode: { mostrarTexto:false, posicao: {"left":30.281469648562297,"top":90.6829673638388,"width":39.629389851238024,"height":5.1944711561043455} },
+    presentes: { mostrarTexto:false, posicao: {"left":30.281469648562297,"top":90.6829673638388,"width":39.629389851238024,"height":5.1944711561043455} },
     manual: { mostrarTexto:false, posicao: {"left":28.032255890575076,"top":83.20310119518108,"width":43.923316443690105,"height":5.424628211885053} }
   },
 
@@ -103,6 +104,7 @@ window.CONFIG = {
         confirm: { left:24.836261293730765, top:53.79169333043701, width:19.439067798562302, height:12.254780877910637 },
         dress: { left:25.360139837219887, top:71.16793736662919, width:17.656676296006335, height:11.169704530137142 },
         map: { left:55.01015436489632, top:53.78086305133473, width:21.407335762779546, height:12.44095593702606 },
+        gift: { left:55.01015436489632, top:53.78086305133473, width:21.407335762779546, height:12.44095593702606 },
         manual: { left:55.62361033534361, top:70.92700950041353, width:20.18050182208466, height:11.175130540589468 }
   },
 
